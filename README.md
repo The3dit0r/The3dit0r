@@ -8,7 +8,7 @@ CS student at FPT University HCMC · Open to internships and junior roles.
 
 **What I'm working on**
 
-<a href="https://octap.biz"><img src="./assets/octap-web.png" alt="OctaP business dashboard" align="left" width="48%" /></a>
+<a href="https://octap.biz"><img src="./assets/octap-web-browser.png" alt="OctaP business dashboard" align="left" width="48%" /></a>
 
 <h3><a href="https://github.com/OctaPointees/octap-web">octap-web</a></h3>
 <sub>React · TypeScript · Vite · Tailwind CSS v4</sub>
@@ -20,7 +20,7 @@ The front end of OctaP, a loyalty points and vouchers platform on the Sui blockc
 <br clear="left" />
 <p>&nbsp;</p>
 
-<a href="https://docs.octap.biz"><img src="./assets/octap-core.png" alt="OctaP SDK docs" align="right" width="48%" /></a>
+<a href="https://docs.octap.biz"><img src="./assets/octap-core-browser.png" alt="OctaP SDK docs" align="right" width="48%" /></a>
 
 <h3><a href="https://github.com/OctaPointees/octap-core">octap-core</a></h3>
 <sub>NestJS · PostgreSQL · Sui Move · TypeScript SDKs</sub>
