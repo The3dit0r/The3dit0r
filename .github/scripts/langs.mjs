@@ -1,7 +1,11 @@
 // Builds langs.svg: the share of code per language across the owner's
-// public, non-fork repositories, from GitHub's own language statistics.
+// public, non-fork repositories, from GitHub's own language statistics,
+// plus a count of the lines of code in those repositories.
 // Usage: GITHUB_TOKEN=... node .github/scripts/langs.mjs <username> [out.svg]
-import { writeFileSync } from "node:fs";
+import { writeFileSync, readFileSync, mkdtempSync, rmSync, statSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import { tmpdir } from "node:os";
+import { join, extname } from "node:path";
 
 const user = process.argv[2];
 const out = process.argv[3] ?? "langs.svg";
@@ -33,6 +37,40 @@ for (const repo of repos) {
   for (const [lang, bytes] of Object.entries(langs)) {
     if (!IGNORE.has(lang)) totals[lang] = (totals[lang] ?? 0) + bytes;
   }
+}
+
+// Lines of code: non-blank lines in tracked source files. Dependencies,
+// build output, lock files and minified files are left out.
+const CODE = new Set([".ts", ".tsx", ".mts", ".cts", ".js", ".jsx", ".mjs", ".cjs", ".css", ".scss", ".sass", ".less",
+  ".html", ".vue", ".svelte", ".astro", ".c", ".h", ".cpp", ".hpp", ".cc", ".cs", ".java", ".py", ".rb", ".go", ".rs",
+  ".sh", ".ps1", ".sql", ".move", ".kt", ".swift", ".php"]);
+const SKIP = /(^|\/)(node_modules|dist|build|out|coverage|vendor|\.next|\.nuxt|\.vercel|bin|obj)\//;
+const MINIFIED = /\.min\.(js|css)$/;
+
+function countLines(cloneUrl) {
+  const dir = mkdtempSync(join(tmpdir(), "loc-"));
+  try {
+    execFileSync("git", ["clone", "--depth", "1", "--quiet", cloneUrl, dir], { stdio: "ignore" });
+    const files = execFileSync("git", ["-C", dir, "ls-files", "-z"], { encoding: "utf8", maxBuffer: 64 << 20 })
+      .split("\0").filter((f) => f && CODE.has(extname(f).toLowerCase()) && !SKIP.test(f) && !MINIFIED.test(f));
+    let lines = 0;
+    for (const f of files) {
+      const path = join(dir, f);
+      if (statSync(path).size > 1 << 20) continue;
+      const text = readFileSync(path, "utf8").split("\n");
+      if (text.some((l) => l.length > 2000)) continue; // bundled or generated
+      lines += text.filter((l) => l.trim()).length;
+    }
+    return lines;
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+}
+
+let loc = 0;
+for (const repo of repos) {
+  if (repo.fork || repo.archived) continue;
+  loc += countLines(repo.clone_url);
 }
 
 const sum = Object.values(totals).reduce((a, b) => a + b, 0);
@@ -69,12 +107,15 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
   text { font: 13px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; }
   .title { font-size: 15px; font-weight: 600; }
   .pct { fill: #59636e; font-variant-numeric: tabular-nums; }
+  .loc { font-weight: 600; fill: #1f2328; }
   @media (prefers-color-scheme: dark) {
     text { fill: #f0f6fc; }
     .pct { fill: #9198a1; }
+    .loc { fill: #f0f6fc; }
   }
 </style>
 <text x="${PAD}" y="30" class="title">Most used languages</text>
+<text x="${W - PAD}" y="30" class="pct" text-anchor="end"><tspan class="loc">${loc.toLocaleString("en-US")}</tspan> lines of code</text>
 <clipPath id="bar"><rect x="${PAD}" y="${BAR_Y}" width="${barW}" height="${BAR_H}" rx="5"/></clipPath>
 <g clip-path="url(#bar)">${segments}</g>
 ${legend}
@@ -82,4 +123,5 @@ ${legend}
 `;
 
 writeFileSync(out, svg);
+console.log(`${loc} lines of code`);
 console.log(rows.map((r) => `${r.name} ${r.pct.toFixed(1)}%`).join("\n"));
