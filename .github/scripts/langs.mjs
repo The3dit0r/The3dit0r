@@ -42,7 +42,8 @@ const rows = sorted.slice(0, TOP).map(([name, b]) => ({ name, pct: (b / sum) * 1
 const rest = sorted.slice(TOP).reduce((a, [, b]) => a + b, 0);
 if (rest) rows.push({ name: "Other", pct: (rest / sum) * 100, color: OTHER });
 
-const W = 420, PAD = 20, BAR_Y = 48, BAR_H = 10, ROW_H = 24;
+// Wide layout: sized for the full width of a GitHub profile README.
+const W = 840, PAD = 20, BAR_Y = 48, BAR_H = 12, ROW_H = 26, COLS = 4;
 const barW = W - PAD * 2;
 let x = PAD;
 const segments = rows.map((r) => {
@@ -52,17 +53,17 @@ const segments = rows.map((r) => {
   return seg;
 }).join("");
 
-const colW = barW / 2;
+const colW = barW / COLS;
 const legend = rows.map((r, i) => {
-  const lx = PAD + (i % 2) * colW;
-  const ly = BAR_Y + BAR_H + 28 + Math.floor(i / 2) * ROW_H;
+  const lx = PAD + (i % COLS) * colW;
+  const ly = BAR_Y + BAR_H + 28 + Math.floor(i / COLS) * ROW_H;
   const pct = r.pct < 0.1 ? "<0.1" : r.pct.toFixed(1);
   return `<circle cx="${lx + 5}" cy="${ly - 4}" r="5" fill="${r.color}"/>` +
     `<text x="${lx + 16}" y="${ly}" class="name">${r.name}</text>` +
     `<text x="${lx + colW - 12}" y="${ly}" class="pct" text-anchor="end">${pct}%</text>`;
 }).join("");
 
-const H = BAR_Y + BAR_H + 28 + Math.ceil(rows.length / 2) * ROW_H;
+const H = BAR_Y + BAR_H + 28 + Math.ceil(rows.length / COLS) * ROW_H;
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Most used languages">
 <style>
   text { font: 13px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; }
