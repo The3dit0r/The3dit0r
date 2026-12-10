@@ -4,6 +4,8 @@ I turn business problems into working products, from the database and API to the
 
 CS student at FPT University HCMC · Open to internships and junior roles.
 
+<img src="./terminal.svg" alt="Terminal: whoami → Quân, CS student @ FPT University HCM; cat now.txt → Building OctaP: loyalty points on Sui; ls projects/ → octap-web, octap-core, gdg-landing, learn-ez" width="100%" />
+
 **What I'm working on**
 
 <a href="https://octap.biz"><img src="./assets/octap-web.png" alt="OctaP business dashboard" align="left" width="48%" /></a>
