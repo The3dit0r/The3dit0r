@@ -5,18 +5,27 @@ I'm a software engineering student at FPT University HCMC.
 
 **What I'm working on**
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 <a href="https://github.com/OctaPointees/octap-web">octap-web</a></h3>
-      The web app for OctaP.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧩 <a href="https://github.com/OctaPointees/octap-core">octap-core</a></h3>
-      OctaP's SDK. <a href="https://docs.octap.biz">Read the docs →</a>
-    </td>
-  </tr>
-</table>
+<a href="https://octap.biz"><img src="./assets/octap-web.png" alt="OctaP landing page" align="left" width="48%" /></a>
+
+<h3><a href="https://github.com/OctaPointees/octap-web">octap-web</a></h3>
+<sub>React · TypeScript · Vite · Tailwind CSS v4</sub>
+
+<a href="https://octap.biz">octap.biz →</a>
+
+The front end of OctaP, a loyalty points and vouchers platform on the Sui blockchain. One monorepo holds the landing page, the business and admin dashboards with Google sign-in, and a member app for customer receipts.
+
+<br clear="left" />
+
+<a href="https://docs.octap.biz"><img src="./assets/octap-core.png" alt="OctaP SDK docs" align="right" width="48%" /></a>
+
+<h3><a href="https://github.com/OctaPointees/octap-core">octap-core</a></h3>
+<sub>NestJS · PostgreSQL · Sui Move · TypeScript SDKs</sub>
+
+<a href="https://docs.octap.biz">docs.octap.biz →</a>
+
+OctaP's backend and SDKs. The API records points and vouchers in PostgreSQL, a worker settles them on Sui, and Node, browser and MCP packages let stores and AI agents plug in.
+
+<br clear="right" />
 
 **Other things I've made**
 
