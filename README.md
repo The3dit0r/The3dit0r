@@ -3,10 +3,23 @@
 I build web apps, mostly with **React + TypeScript**, and sometimes things that live in the terminal.
 I'm a software engineering student at FPT University HCMC.
 
-**Things I've made**
+**What I'm working on**
 
-- 🌐 **[octap-web](https://github.com/OctaPointees/octap-web)**: the web app for OctaP
-- 🧩 **[octap-core](https://github.com/OctaPointees/octap-core)**: OctaP's SDK ([docs](https://docs.octap.biz))
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 <a href="https://github.com/OctaPointees/octap-web">octap-web</a></h3>
+      The web app for OctaP.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧩 <a href="https://github.com/OctaPointees/octap-core">octap-core</a></h3>
+      OctaP's SDK. <a href="https://docs.octap.biz">Read the docs →</a>
+    </td>
+  </tr>
+</table>
+
+**Other things I've made**
+
 - 🎉 **[gdg-landing](https://github.com/The3dit0r/gdg-landing)**: landing page for GDG On Campus, FPT University HCMC ([live](https://gdg-landing.vercel.app))
 - 🖥️ **[terminal-render](https://github.com/The3dit0r/terminal-render)** and **[react-ink-template](https://github.com/The3dit0r/react-ink-template)**: terminal UIs with TypeScript, React and Ink
 - 📚 **[learn-ez](https://github.com/The3dit0r/learn-ez)**: turns documents into interactive roadmaps and practice questions ([live](https://learn-ez-nine.vercel.app))
