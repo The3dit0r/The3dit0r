@@ -28,3 +28,7 @@ I'm a software engineering student at FPT University HCMC.
 <p align="center">
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=vscode,git,github,gitlab" alt="Tools" /></a>
 </p>
+
+<p align="center">
+  <img src="./langs.svg" alt="Most used languages" />
+</p>
