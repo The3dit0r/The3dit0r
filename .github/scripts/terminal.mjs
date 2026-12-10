@@ -6,6 +6,7 @@ import { writeFileSync } from "node:fs";
 const SESSION = [
   { cmd: "whoami", out: ["Quân, CS student @ FPT University HCM"] },
   { cmd: "cat now.txt", out: ["Building OctaP: loyalty points on Sui"] },
+  { cmd: "cat plans.txt", out: ["→ Ship OctaP v1.0", "→ Go deeper on AI agents and MCP", "→ Land a solutions engineering internship"] },
   { cmd: "ls projects/", out: ["octap-web  octap-core  gdg-landing  learn-ez"] },
 ];
 
@@ -68,7 +69,7 @@ const cursor =
   `<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" begin="clock.begin+${f(idleAt)}s" repeatCount="indefinite"/>` +
   `</tspan></text>`;
 
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Terminal: whoami, cat now.txt, ls projects">
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Terminal: whoami, cat now.txt, cat plans.txt, ls projects">
 <style>
   text { font: ${FONT}px ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; white-space: pre; fill: #e6edf3; }
   .p { fill: #7ee787; font-weight: 600; }
@@ -83,7 +84,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
 <circle cx="22" cy="${BAR / 2}" r="6" fill="#ff5f57"/>
 <circle cx="42" cy="${BAR / 2}" r="6" fill="#febc2e"/>
 <circle cx="62" cy="${BAR / 2}" r="6" fill="#28c840"/>
-<text x="${W / 2}" y="${BAR / 2 + 4}" text-anchor="middle" class="t">quan@octap: ~</text>
+<text x="${W / 2}" y="${BAR / 2 + 4}" text-anchor="middle" class="t">the3dit0r@github: ~</text>
 ${body}
 ${cursor}
 </svg>
