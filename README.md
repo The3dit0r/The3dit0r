@@ -15,6 +15,7 @@ I'm a software engineering student at FPT University HCMC.
 The front end of OctaP, a loyalty points and vouchers platform on the Sui blockchain. One monorepo holds the landing page, the business and admin dashboards with Google sign-in, and a member app for customer receipts.
 
 <br clear="left" />
+<p>&nbsp;</p>
 
 <a href="https://docs.octap.biz"><img src="./assets/octap-core.png" alt="OctaP SDK docs" align="right" width="48%" /></a>
 
@@ -26,6 +27,7 @@ The front end of OctaP, a loyalty points and vouchers platform on the Sui blockc
 OctaP's backend and SDKs. The API records points and vouchers in PostgreSQL, a worker settles them on Sui, and Node, browser and MCP packages let stores and AI agents plug in.
 
 <br clear="right" />
+<p>&nbsp;</p>
 
 **Other things I've made**
 
