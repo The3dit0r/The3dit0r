@@ -41,19 +41,19 @@ OctaP's backend and SDKs. The API records points and vouchers in PostgreSQL, a w
 <p align="center"><b>What I use</b></p>
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,nodejs,supabase,postgres,vercel" alt="My stack" /></a>
+  <img src="./assets/icons-stack.svg" alt="TypeScript, React, TanStack, Vite, Tailwind CSS, Node.js, NestJS, Drizzle, Zod, Supabase, PostgreSQL, Vercel" />
 </p>
 
 <p align="center">Also, for coursework and side projects:</p>
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=cs,java,py,cpp" alt="Other languages" /></a>
+  <img src="./assets/icons-other.svg" alt="C#, Java, Python, C++" />
 </p>
 
 <p align="center"><b>Tools</b></p>
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=vscode,git,github,gitlab,figma" alt="Tools" /></a>
+  <img src="./assets/icons-tools.svg" alt="VS Code, Git, GitHub, GitLab, npm, Vitest, ESLint, Prettier, Playwright, Figma" />
 </p>
 
 <p align="center">
