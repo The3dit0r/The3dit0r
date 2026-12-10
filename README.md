@@ -2,7 +2,8 @@
 
 I turn business problems into working products, from the database and API to the dashboard people use and the AI agents that work alongside them. Currently building **OctaP**, loyalty points that customers can verify on the Sui blockchain.
 
-CS student at FPT University HCMC · Open to internships and junior roles.
+CS student at FPT University HCMC · Open to internships and junior roles.<br>
+🗣️ Vietnamese (native) · English (IELTS 7.5)
 
 <img src="./terminal.svg" alt="Terminal: whoami → Quân, CS student @ FPT University HCM; cat now.txt → Building OctaP: loyalty points on Sui; cat plans.txt → Ship OctaP v1.0, Go deeper on AI agents and MCP, Land a solutions engineering internship; ls projects/ → octap-web, octap-core, gdg-landing, learn-ez" width="100%" />
 
