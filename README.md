@@ -5,7 +5,7 @@ I'm a software engineering student at FPT University HCMC.
 
 **What I'm working on**
 
-<a href="https://octap.biz"><img src="./assets/octap-web.png" alt="OctaP landing page" align="left" width="48%" /></a>
+<a href="https://octap.biz"><img src="./assets/octap-web.png" alt="OctaP business dashboard" align="left" width="48%" /></a>
 
 <h3><a href="https://github.com/OctaPointees/octap-web">octap-web</a></h3>
 <sub>React · TypeScript · Vite · Tailwind CSS v4</sub>
