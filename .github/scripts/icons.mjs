@@ -7,8 +7,13 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const ROWS = {
   stack: ["ts", "react", "si:tanstack", "vite", "tailwind", "nodejs", "nestjs", "si:drizzle", "si:zod", "supabase", "postgres", "vercel"],
   other: ["cs", "java", "py", "cpp"],
+  "octap-web": ["react", "ts", "si:tanstack", "vite", "tailwind", "dev:playwright"],
+  "octap-core": ["nestjs", "ts", "postgres", "si:drizzle", "si:zod", "si:sui", "vitest", "docker"],
   tools: ["vscode", "git", "github", "gitlab", "npm", "vitest", "si:eslint", "si:prettier", "dev:playwright", "figma"],
 };
+
+// Displayed height in pixels; rows not listed are 48 like skillicons.
+const HEIGHT = { "octap-web": 32, "octap-core": 32 };
 
 // Brand colors that are too dark to read on the tile get a lighter shade
 // the brand itself uses.
@@ -74,7 +79,7 @@ for (const [name, refs] of Object.entries(ROWS)) {
     `<svg x="${i * (TILE + GAP)}" y="0" width="${TILE}" height="${TILE}" viewBox="0 0 ${TILE} ${TILE}" fill="none">${scopeIds(t, `i${i}`)}</svg>`
   ).join("\n");
   const label = refs.map((r) => r.replace(/^\w+:/, "")).join(", ");
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${(w * 48) / TILE}" height="48" viewBox="0 0 ${w} ${TILE}" fill="none" role="img" aria-label="${label}">\n${body}\n</svg>\n`;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${(w * (HEIGHT[name] ?? 48)) / TILE}" height="${HEIGHT[name] ?? 48}" viewBox="0 0 ${w} ${TILE}" fill="none" role="img" aria-label="${label}">\n${body}\n</svg>\n`;
   writeFileSync(`assets/icons-${name}.svg`, svg);
   console.log(`assets/icons-${name}.svg: ${refs.length} icons`);
 }
