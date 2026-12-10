@@ -11,14 +11,20 @@ I'm a software engineering student at FPT University HCMC.
 - 🖥️ **[terminal-render](https://github.com/The3dit0r/terminal-render)** and **[react-ink-template](https://github.com/The3dit0r/react-ink-template)**: terminal UIs with TypeScript, React and Ink
 - 📚 **[learn-ez](https://github.com/The3dit0r/learn-ez)**: turns documents into interactive roadmaps and practice questions ([live](https://learn-ez-nine.vercel.app))
 
-**What I use**
+<p align="center"><b>What I use</b></p>
 
-[![My stack](https://skillicons.dev/icons?i=ts,react,vite,tailwind,nodejs,supabase,postgres,vercel)](https://skillicons.dev)
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,nodejs,supabase,postgres,vercel" alt="My stack" /></a>
+</p>
 
-Also, for coursework and side projects:
+<p align="center">Also, for coursework and side projects:</p>
 
-[![Other languages](https://skillicons.dev/icons?i=cs,java,py,cpp)](https://skillicons.dev)
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=cs,java,py,cpp" alt="Other languages" /></a>
+</p>
 
-**Tools**
+<p align="center"><b>Tools</b></p>
 
-[![Tools](https://skillicons.dev/icons?i=vscode,git,github,gitlab)](https://skillicons.dev)
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=vscode,git,github,gitlab" alt="Tools" /></a>
+</p>
