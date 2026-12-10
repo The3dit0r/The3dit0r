@@ -1,7 +1,8 @@
 ### Hi, I'm Quân 👋
 
-I build web apps, mostly with **React + TypeScript**, and sometimes things that live in the terminal.
-I'm a software engineering student at FPT University HCMC.
+I turn business problems into working products, from the database and API to the dashboard people use and the AI agents that work alongside them. Currently building **OctaP**, loyalty points that customers can verify on the Sui blockchain.
+
+CS student at FPT University HCMC · Open to internships and junior roles.
 
 **What I'm working on**
 
